@@ -1,0 +1,39 @@
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\Red Doorz.exe.config
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\Red Doorz.exe
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\Red Doorz.pdb
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.csproj.AssemblyReference.cache
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.csproj.SuggestedBindingRedirects.cache
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red_Doorz.Properties.Resources.resources
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.csproj.GenerateResource.cache
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.csproj.CoreCompileInputs.cache
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.exe
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.pdb
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red_Doorz.Login.resources
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red_Doorz.Booking.resources
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\BouncyCastle.Crypto.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\Google.Protobuf.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\K4os.Compression.LZ4.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\K4os.Hash.xxHash.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\MySql.Data.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Buffers.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.IO.Pipelines.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Memory.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Numerics.Vectors.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\BouncyCastle.Crypto.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\Google.Protobuf.pdb
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\Google.Protobuf.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\K4os.Compression.LZ4.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\K4os.Hash.xxHash.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\MySql.Data.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Buffers.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.IO.Pipelines.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Memory.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Numerics.Vectors.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\_DPK\Red Doorz\Red Doorz\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red Doorz.csproj.CopyComplete
+D:\_DPK\Red Doorz\Red Doorz\obj\Debug\Red_Doorz.Form1.resources
